@@ -24,6 +24,9 @@ Rollback-Strategie (VM-Snapshots): Für den täglichen Betrieb wurde eine Richtl
 Result:
 Ein vollständiger und automatisierter Schutz der Infrastruktur wurde erreicht. Durch die ZSTD-Kompression werden beispielsweise 50 GB VM-Speicher auf weniger als 5 GB Archivgröße reduziert, wodurch der begrenzte USB-Speicher optimal genutzt wird. System-Updates können nun risikofrei durchgeführt werden, und im Falle eines Totalausfalls steht eine sofort einsatzbereite Offline-Kopie zur Verfügung.
 
+** Proxmox Snapshot & Rollback-Strategie:**
+![VM Snapshots](proxmox-snapshot.png)
+
 ---------------------------------------
 
 Phase 2: Architektur-Optimierung und Lifecycle-Management
@@ -89,3 +92,6 @@ Sicherheitskonzept (Micro-Segmentation): Die integrierte Proxmox VE Firewall wur
 
 Result:
 Die Infrastruktur verfügt nun über eine hochperformante, ressourcenschonende Storage-Basis, die perfekt auf die Hardware abgestimmt ist. Durch die Implementierung der Proxmox-Firewall wurde eine tiefgreifende "Defense-in-Depth"-Sicherheitsarchitektur etabliert, die Bedrohungen direkt am virtuellen Netzwerkadapter der jeweiligen VM blockiert und den Hypervisor vor unbefugtem Zugriff schützt.
+
+** Server Performance & Ressourcenauslastung:**
+![Proxmox Dashboard](proxmox-dashboard.png)
